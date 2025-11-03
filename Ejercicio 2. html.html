@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dolce Equilibrio</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="recet.css">
+</head>
+<body>
+    <header>
+        <div class="logo">           
+            <a href="index.html">
+                <img src="https://uploads.turbologo.com/uploads/design/preview_image/82267655/watermark_preview_image20250617-1-1qan0gz.png"
+                     alt="Logo Recetas Diabeticas" class="logo-img"
+                     style="background:none;border:none;padding:0;cursor:pointer;">
+            </a>
+            <span id="site-name">Dolce Equilibrio</span>
+        </div>
+
+        <div class="header-right">
+            <form class="search-bar" action="#" method="get" id="search-form">
+                <input id="search-input" type="text" placeholder="Buscar recetas...">
+                <button id="search-button" type="submit">Buscar</button>
+            </form>
+
+            <button id="langToggle" class="lang-toggle">EN</button>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <ul class="nav-links">
+            <li><a id="nav-home" href="Ejercicio%201.html">Inicio</a></li>
+            <li><a id="nav-recipes" href="Ejercicio%202.%20html.html">Recetas</a></li>
+            <li><a id="nav-tips" href="Este.html">Consejos</a></li>
+            <li><a id="nav-contact" href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <h1 id="main-title" class="main-title">Recetas para Diabéticos</h1>
+
+    <section class="content-panel">
+        <nav class="recipe-list">
+            <ul>
+                <li><a id="r-1" href="Desa.Salud.html">Desayunos Saludables</a></li>
+                <li><a id="r-2" href="Desa.Salud.html">Almuerzos Balanceados</a></li>
+                <li><a id="r-3" href="Desa.Salud.html">Cenas Ligeras</a></li>
+                <li><a id="r-4" href="Desa.Salud.html">Snacks y Meriendas</a></li>
+                <li><a id="r-5" href="Desa.Salud.html">Sin Azúcar</a></li>
+            </ul>
+        </nav>
+
+        <div class="intro">
+            <h2 id="intro-title">Bienvenido</h2>
+            <p id="intro-paragraph">
+                Descubre una selección de recetas especialmente pensadas para personas con diabetes. Aquí encontrarás opciones deliciosas, nutritivas y fáciles de preparar, que te ayudarán a mantener un control adecuado de tu glucosa sin renunciar al sabor. Explora nuestras categorías y encuentra la receta perfecta para cada momento del día.
+            </p>
+        </div>
+    </section>
+
+    <footer id="contacto">
+        <p id="footer-contact">Contacto: BarriaMorales12@email.com | Tel: 555-123-4567, 555-555-6553</p>
+    </footer>
+
+    <script>
+        (function() {
+            var currentLang = 'es'; // idioma actual
+            var btn = document.getElementById('langToggle');
+
+            var translations = {
+                en: {
+                    htmlLang: 'en',
+                    title: 'Dolce Equilibrio',
+                    siteName: 'Dolce Equilibrio',
+                    imgAlt: 'Diabetic Recipes Logo',
+                    searchPlaceholder: 'Search recipes...',
+                    searchButton: 'Search',
+                    navHome: 'Home',
+                    navRecipes: 'Recipes',
+                    navTips: 'Tips',
+                    navContact: 'Contact',
+                    mainTitle: 'Recipes for Diabetics',
+                    r1: 'Healthy Breakfasts',
+                    r2: 'Balanced Lunches',
+                    r3: 'Light Dinners',
+                    r4: 'Snacks & Treats',
+                    r5: 'Sugar-Free',
+                    introTitle: 'Welcome',
+                    introParagraph: 'Discover a selection of recipes specially designed for people with diabetes. Here you will find delicious, nutritious and easy-to-prepare options that help you keep glucose levels under control without sacrificing flavor. Explore our categories and find the perfect recipe for every moment of the day.',
+                    footerContact: 'Contact: BarriaMorales12@email.com | Phone: 555-123-4567, 555-555-6553'
+                },
+                es: {
+                    htmlLang: 'es',
+                    title: 'Dolce Equilibrio',
+                    siteName: 'Dolce Equilibrio',
+                    imgAlt: 'Logo Recetas Diabeticas',
+                    searchPlaceholder: 'Buscar recetas...',
+                    searchButton: 'Buscar',
+                    navHome: 'Inicio',
+                    navRecipes: 'Recetas',
+                    navTips: 'Consejos',
+                    navContact: 'Contacto',
+                    mainTitle: 'Recetas para Diabéticos',
+                    r1: 'Desayunos Saludables',
+                    r2: 'Almuerzos Balanceados',
+                    r3: 'Cenas Ligeras',
+                    r4: 'Snacks y Meriendas',
+                    r5: 'Sin Azúcar',
+                    introTitle: 'Bienvenido',
+                    introParagraph: 'Descubre una selección de recetas especialmente pensadas para personas con diabetes. Aquí encontrarás opciones deliciosas, nutritivas y fáciles de preparar, que te ayudarán a mantener un control adecuado de tu glucosa sin renunciar al sabor. Explora nuestras categorías y encuentra la receta perfecta para cada momento del día.',
+                    footerContact: 'Contacto: BarriaMorales12@email.com | Tel: 555-123-4567, 555-555-6553'
+                }
+            };
+
+            function applyTranslations(lang) {
+                var t = translations[lang];
+                document.documentElement.lang = t.htmlLang;
+                document.title = t.title;
+                document.getElementById('site-name').innerText = t.siteName;
+                var img = document.querySelector('.logo-img');
+                if (img) img.alt = t.imgAlt;
+                document.getElementById('search-input').placeholder = t.searchPlaceholder;
+                document.getElementById('search-button').innerText = t.searchButton;
+                document.getElementById('nav-home').innerText = t.navHome;
+                document.getElementById('nav-recipes').innerText = t.navRecipes;
+                document.getElementById('nav-tips').innerText = t.navTips;
+                document.getElementById('nav-contact').innerText = t.navContact;
+                document.getElementById('main-title').innerText = t.mainTitle;
+                document.getElementById('r-1').innerText = t.r1;
+                document.getElementById('r-2').innerText = t.r2;
+                document.getElementById('r-3').innerText = t.r3;
+                document.getElementById('r-4').innerText = t.r4;
+                document.getElementById('r-5').innerText = t.r5;
+                document.getElementById('intro-title').innerText = t.introTitle;
+                document.getElementById('intro-paragraph').innerText = t.introParagraph;
+                document.getElementById('footer-contact').innerText = t.footerContact;
+            }
+
+            btn.addEventListener('click', function() {
+                if (currentLang === 'es') {
+                    currentLang = 'en';
+                    applyTranslations('en');
+                    btn.innerText = 'ES';
+                } else {
+                    currentLang = 'es';
+                    applyTranslations('es');
+                    btn.innerText = 'EN';
+                }
+            });
+
+            // Mantener estado inicial en español (botón EN)
+            applyTranslations('es');
+            btn.innerText = 'EN';
+        })();
+    </script>
+</body>
+</html>

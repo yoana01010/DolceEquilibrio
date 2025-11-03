@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recetas Saludables para Personas Diabéticas</title>
+    <link rel="stylesheet" href="stail.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" style="display:flex;align-items:center;gap:1rem;text-decoration:none;">
+            <img src="https://uploads.turbologo.com/uploads/design/preview_image/82267655/watermark_preview_image20250617-1-1qan0gz.png" alt="Logo Recetas Diabéticas" class="logo">
+            <span id="titulo-banner" style="font-size:1.5rem;font-weight:700;color:#fff;">Recetas Diabéticas</span>
+        </a>
+        <form class="search-bar" autocomplete="off">
+            <input type="text" placeholder="Buscar recetas saludables...">
+            <button type="submit">Buscar</button>
+        </form>
+    </header>
+    <nav>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="Ejercicio%201.html">Inicio</a></li>
+            <li><a href="Ejercicio%202.%20html.html">Recetas</a></li>
+            <li><a href="Este.html">Consejos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button onclick="toggleNavTranslate()">Traducir</button>
+    </nav>
+    <section class="intro">
+        <h1 id="titulo-principal">Recetas Saludables para Personas Diabéticas</h1>
+        <button onclick="toggleTranslate('titulo-principal', 'Recetas Saludables para Personas Diabéticas', 'Healthy Recipes for Diabetic People')">Traducir</button>
+        <p id="intro-p">
+            Descubre una variedad de recetas diseñadas especialmente para personas con diabetes. Encuentra opciones deliciosas y equilibradas para cada momento del día: desayunos, almuerzos, cenas, snacks y postres sin azúcar. Aprende a preparar platillos que te ayudarán a mantener tus niveles de glucosa estables y a disfrutar de la comida sin preocupaciones.
+        </p>
+        <button onclick="toggleTranslate('intro-p', 
+            'Descubre una variedad de recetas diseñadas especialmente para personas con diabetes. Encuentra opciones deliciosas y equilibradas para cada momento del día: desayunos, almuerzos, cenas, snacks y postres sin azúcar. Aprende a preparar platillos que te ayudarán a mantener tus niveles de glucosa estables y a disfrutar de la comida sin preocupaciones.',
+            'Discover a variety of recipes specially designed for people with diabetes. Find delicious and balanced options for every moment of the day: breakfasts, lunches, dinners, snacks, and sugar-free desserts. Learn how to prepare dishes that will help you keep your glucose levels stable and enjoy food without worries.'
+        )">Traducir</button>
+    </section>
+    <div class="container">
+        <div class="info">
+            <h2 id="info-h2">Recetas para Cada Momento del Día</h2>
+            <button onclick="toggleTranslate('info-h2', 'Recetas para Cada Momento del Día', 'Recipes for Every Time of Day')">Traducir</button>
+
+            <h3 id="desayunos-h3">Desayunos Saludables</h3>
+            <button onclick="toggleTranslate('desayunos-h3', 'Desayunos Saludables', 'Healthy Breakfasts')">Traducir</button>
+            <ul>
+                <li id="desayuno1">
+                    <strong>Avena integral con frutas frescas y semillas de chía:</strong>
+                    Cocina 1/2 taza de avena en agua o leche descremada. Al servir, agrega rodajas de plátano o manzana y una cucharadita de semillas de chía.
+                </li>
+                <button onclick="toggleTranslate('desayuno1',
+                    '<strong>Avena integral con frutas frescas y semillas de chía:</strong> Cocina 1/2 taza de avena en agua o leche descremada. Al servir, agrega rodajas de plátano o manzana y una cucharadita de semillas de chía.',
+                    '<strong>Whole oats with fresh fruits and chia seeds:</strong> Cook 1/2 cup of oats in water or skim milk. When serving, add banana or apple slices and a teaspoon of chia seeds.'
+                )">Traducir</button>
+
+                <li id="desayuno2">
+                    <strong>Omelette de claras con espinaca y tomate:</strong>
+                    Bate 3 claras de huevo, añade espinaca picada y tomate en cubos. Cocina en sartén antiadherente con unas gotas de aceite de oliva.
+                </li>
+                <button onclick="toggleTranslate('desayuno2',
+                    '<strong>Omelette de claras con espinaca y tomate:</strong> Bate 3 claras de huevo, añade espinaca picada y tomate en cubos. Cocina en sartén antiadherente con unas gotas de aceite de oliva.',
+                    '<strong>Egg white omelette with spinach and tomato:</strong> Beat 3 egg whites, add chopped spinach and diced tomato. Cook in a nonstick pan with a few drops of olive oil.'
+                )">Traducir</button>
+
+                <li id="desayuno3">
+                    <strong>Yogur natural sin azúcar con nueces y fresas:</strong>
+                    Sirve 1 taza de yogur natural, agrega fresas picadas y un puñado pequeño de nueces troceadas.
+                </li>
+                <button onclick="toggleTranslate('desayuno3',
+                    '<strong>Yogur natural sin azúcar con nueces y fresas:</strong> Sirve 1 taza de yogur natural, agrega fresas picadas y un puñado pequeño de nueces troceadas.',
+                    '<strong>Unsweetened natural yogurt with nuts and strawberries:</strong> Serve 1 cup of natural yogurt, add chopped strawberries and a small handful of chopped nuts.'
+                )">Traducir</button>
+            </ul>
+
+            <h3 id="almuerzos-h3">Almuerzos Balanceados</h3>
+            <button onclick="toggleTranslate('almuerzos-h3', 'Almuerzos Balanceados', 'Balanced Lunches')">Traducir</button>
+            <ul>
+                <li id="almuerzo1">
+                    <strong>Ensalada de pollo a la plancha con vegetales y quinoa:</strong>
+                    Asa una pechuga de pollo, corta en tiras y mezcla con lechuga, tomate, pepino y 1/2 taza de quinoa cocida. Aliña con limón y aceite de oliva.
+                </li>
+                <button onclick="toggleTranslate('almuerzo1',
+                    '<strong>Ensalada de pollo a la plancha con vegetales y quinoa:</strong> Asa una pechuga de pollo, corta en tiras y mezcla con lechuga, tomate, pepino y 1/2 taza de quinoa cocida. Aliña con limón y aceite de oliva.',
+                    '<strong>Grilled chicken salad with vegetables and quinoa:</strong> Grill a chicken breast, slice it and mix with lettuce, tomato, cucumber and 1/2 cup cooked quinoa. Dress with lemon and olive oil.'
+                )">Traducir</button>
+
+                <li id="almuerzo2"></li>
+                    <strong>Pescado al horno con brócoli y arroz integral:</strong>
+                    Coloca un filete de pescado con especias al gusto en una bandeja, hornea 20 minutos a 180°C. Acompaña con brócoli al vapor y 1/2 taza de arroz integral.
+                </li>
+                <button onclick="toggleTranslate('almuerzo2',
+                    '<strong>Pescado al horno con brócoli y arroz integral:</strong> Coloca un filete de pescado con especias al gusto en una bandeja, hornea 20 minutos a 180°C. Acompaña con brócoli al vapor y 1/2 taza de arroz integral.',
+                    '<strong>Baked fish with broccoli and brown rice:</strong> Place a seasoned fish fillet on a tray, bake for 20 minutes at 180°C (350°F). Serve with steamed broccoli and 1/2 cup brown rice.'
+                )">Traducir</button>
+
+                <li id="almuerzo3">
+                    <strong>Guiso de lentejas con verduras:</strong>
+                    Cocina 1 taza de lentejas con zanahoria, cebolla, pimiento y tomate. Sazona con laurel y pimentón dulce.
+                </li>
+                <button onclick="toggleTranslate('almuerzo3',
+                    '<strong>Guiso de lentejas con verduras:</strong> Cocina 1 taza de lentejas con zanahoria, cebolla, pimiento y tomate. Sazona con laurel y pimentón dulce.',
+                    '<strong>Lentil stew with vegetables:</strong> Cook 1 cup of lentils with carrot, onion, pepper and tomato. Season with bay leaf and sweet paprika.'
+                )">Traducir</button>
+            </ul>
+
+            <h3 id="cenas-h3">Cenas Ligeras</h3>
+            <button onclick="toggleTranslate('cenas-h3', 'Cenas Ligeras', 'Light Dinners')">Traducir</button>
+            <ul>
+                <li id="cena1">
+                    <strong>Crema de calabaza sin crema ni mantequilla:</strong>
+                    Hierve calabaza, cebolla y zanahoria. Tritura con caldo de verduras hasta obtener una crema suave. Añade pimienta al gusto.
+                </li>
+                <button onclick="toggleTranslate('cena1',
+                    '<strong>Crema de calabaza sin crema ni mantequilla:</strong> Hierve calabaza, cebolla y zanahoria. Tritura con caldo de verduras hasta obtener una crema suave. Añade pimienta al gusto.',
+                    '<strong>Pumpkin soup without cream or butter:</strong> Boil pumpkin, onion and carrot. Blend with vegetable broth until smooth. Add pepper to taste.'
+                )">Traducir</button>
+
+                <li id="cena2">
+                    <strong>Ensalada de atún con garbanzos y aguacate:</strong>
+                    Mezcla atún al agua, 1/2 taza de garbanzos cocidos, tomate, cebolla y aguacate en cubos. Aliña con limón.
+                </li>
+                <button onclick="toggleTranslate('cena2',
+                    '<strong>Ensalada de atún con garbanzos y aguacate:</strong> Mezcla atún al agua, 1/2 taza de garbanzos cocidos, tomate, cebolla y aguacate en cubos. Aliña con limón.',
+                    '<strong>Tuna salad with chickpeas and avocado:</strong> Mix tuna in water, 1/2 cup cooked chickpeas, tomato, onion and diced avocado. Dress with lemon.'
+                )">Traducir</button>
+
+                <li id="cena3"></li>
+                    <strong>Verduras asadas con pechuga de pavo:</strong>
+                    Asa calabacín, berenjena y pimientos en el horno. Sirve con pechuga de pavo a la plancha.
+                </li>
+                <button onclick="toggleTranslate('cena3',
+                    '<strong>Verduras asadas con pechuga de pavo:</strong> Asa calabacín, berenjena y pimientos en el horno. Sirve con pechuga de pavo a la plancha.',
+                    '<strong>Roasted vegetables with turkey breast:</strong> Roast zucchini, eggplant and peppers in the oven. Serve with grilled turkey breast.'
+                )">Traducir</button>
+            </ul>
+
+            <h3 id="snacks-h3">Snacks y Meriendas</h3>
+            <button onclick="toggleTranslate('snacks-h3', 'Snacks y Meriendas', 'Snacks and Light Bites')">Traducir</button>
+            <ul>
+                <li id="snack1">
+                    <strong>Palitos de zanahoria y apio con hummus:</strong>
+                    Corta zanahoria y apio en tiras. Sirve con 2 cucharadas de hummus casero.
+                </li>
+                <button onclick="toggleTranslate('snack1',
+                    '<strong>Palitos de zanahoria y apio con hummus:</strong> Corta zanahoria y apio en tiras. Sirve con 2 cucharadas de hummus casero.',
+                    '<strong>Carrot and celery sticks with hummus:</strong> Cut carrot and celery into sticks. Serve with 2 tablespoons of homemade hummus.'
+                )">Traducir</button>
+
+                <li id="snack2">
+                    <strong>Fruta fresca en porciones controladas:</strong>
+                    Elige frutas como manzana, pera o naranja y consume una porción pequeña (1 unidad mediana).
+                </li>
+                <button onclick="toggleTranslate('snack2',
+                    '<strong>Fruta fresca en porciones controladas:</strong> Elige frutas como manzana, pera o naranja y consume una porción pequeña (1 unidad mediana).',
+                    '<strong>Fresh fruit in controlled portions:</strong> Choose fruits like apple, pear or orange and consume a small portion (1 medium unit).'
+                )">Traducir</button>
+
+                <li id="snack3">
+                    <strong>Puñado de frutos secos sin sal ni azúcar:</strong>
+                    Consume 10-12 almendras o nueces naturales como colación.
+                </li>
+                <button onclick="toggleTranslate('snack3',
+                    '<strong>Puñado de frutos secos sin sal ni azúcar:</strong> Consume 10-12 almendras o nueces naturales como colación.',
+                    '<strong>A handful of unsalted, unsweetened nuts:</strong> Consume 10-12 almonds or natural walnuts as a snack.'
+                )">Traducir</button>
+            </ul>
+
+            <h3 id="postres-h3">Postres Sin Azúcar</h3>
+            <button onclick="toggleTranslate('postres-h3', 'Postres Sin Azúcar', 'Sugar-Free Desserts')">Traducir</button>
+            <ul>
+                <li id="postre1">
+                    <strong>Gelatina light de frutas naturales:</strong>
+                    Prepara gelatina sin azúcar y agrega trozos de frutas como fresas o kiwi antes de que cuaje.
+                </li>
+                <button onclick="toggleTranslate('postre1',
+                    '<strong>Gelatina light de frutas naturales:</strong> Prepara gelatina sin azúcar y agrega trozos de frutas como fresas o kiwi antes de que cuaje.',
+                    '<strong>Light jelly with natural fruits:</strong> Prepare sugar-free jelly and add pieces of fruits like strawberries or kiwi before it sets.'
+                )">Traducir</button>
+
+                <li id="postre2">
+                    <strong>Manzana asada con canela:</strong>
+                    Parte una manzana por la mitad, espolvorea canela y hornea 20 minutos a 180°C.
+                </li>
+                <button onclick="toggleTranslate('postre2',
+                    '<strong>Manzana asada con canela:</strong> Parte una manzana por la mitad, espolvorea canela y hornea 20 minutos a 180°C.',
+                    '<strong>Baked apple with cinnamon:</strong> Cut an apple in half, sprinkle cinnamon and bake for 20 minutes at 180°C (350°F).'
+                )">Traducir</button>
+
+                <li id="postre3">
+                    <strong>Mousse de cacao con aguacate y edulcorante natural:</strong>
+                    Tritura 1/2 aguacate maduro con 1 cucharada de cacao puro y edulcorante al gusto. Mezcla hasta obtener una textura cremosa.
+                </li>
+                <button onclick="toggleTranslate('postre3',
+                    '<strong>Mousse de cacao con aguacate y edulcorante natural:</strong> Tritura 1/2 aguacate maduro con 1 cucharada de cacao puro y edulcorante al gusto. Mezcla hasta obtener una textura cremosa.',
+                    '<strong>Cocoa mousse with avocado and natural sweetener:</strong> Blend 1/2 ripe avocado with 1 tablespoon of pure cocoa and sweetener to taste. Mix until creamy.'
+                )">Traducir</button>
+            </ul>
+
+            <p id="info-final">
+                Todas nuestras recetas están pensadas para ayudarte a mantener una alimentación variada, sabrosa y adecuada para el control de la diabetes. ¡Cuida tu salud sin renunciar al placer de comer!
+            </p>
+            <button onclick="toggleTranslate('info-final',
+                'Todas nuestras recetas están pensadas para ayudarte a mantener una alimentación variada, sabrosa y adecuada para el control de la diabetes. ¡Cuida tu salud sin renunciar al placer de comer!',
+                'All our recipes are designed to help you maintain a varied, tasty and diabetes-friendly diet. Take care of your health without giving up the pleasure of eating!'
+            )">Traducir</button>
+        </div>
+        <aside class="sidebar">
+            <h4 id="sidebar-h4">Consejos para Cocinar y Comer Saludable</h4>
+            <button onclick="toggleTranslate('sidebar-h4', 'Consejos para Cocinar y Comer Saludable', 'Tips for Cooking and Eating Healthy')">Traducir</button>
+            <ul>
+                <li id="sidebar1">Prefiere alimentos frescos y naturales</li>
+                <button onclick="toggleTranslate('sidebar1','Prefiere alimentos frescos y naturales','Prefer fresh and natural foods')">Traducir</button>
+
+                <li id="sidebar2">Usa métodos de cocción como hornear, asar o cocer al vapor</li>
+                <button onclick="toggleTranslate('sidebar2','Usa métodos de cocción como hornear, asar o cocer al vapor','Use cooking methods like baking, roasting or steaming')">Traducir</button>
+
+                <li id="sidebar3">Evita azúcares añadidos y productos ultraprocesados</li>
+                <button onclick="toggleTranslate('sidebar3','Evita azúcares añadidos y productos ultraprocesados','Avoid added sugars and ultra-processed products')">Traducir</button>
+
+                <li id="sidebar4">Incluye fibra en tus recetas con legumbres y cereales integrales</li>
+                <button onclick="toggleTranslate('sidebar4','Incluye fibra en tus recetas con legumbres y cereales integrales','Include fiber in your recipes with legumes and whole grains')">Traducir</button>
+
+                <li id="sidebar5">Lee las etiquetas de los alimentos antes de usarlos</li>
+                <button onclick="toggleTranslate('sidebar5','Lee las etiquetas de los alimentos antes de usarlos','Read food labels before using them')">Traducir</button>
+
+                <li id="sidebar6">Agrega hierbas y especias para dar sabor sin sal ni azúcar</li>
+                <button onclick="toggleTranslate('sidebar6','Agrega hierbas y especias para dar sabor sin sal ni azúcar','Add herbs and spices to flavor without salt or sugar')">Traducir</button>
+            </ul>
+        </aside>
+    </div>
+    <footer id="contacto">
+        <p id="footer-p">Contacto: <a href="mailto:BarriaMorales12@email.com" style="color:#c8e6c9;text-decoration:underline;">BarriaMorales12@email.com</a> | Tel: 555-123-4567, 555-555-6553</p>
+        <button onclick="toggleTranslate('footer-p', 
+            'Contacto: <a href=&quot;mailto:BarriaMorales12@email.com&quot; style=&quot;color:#c8e6c9;text-decoration:underline;&quot;>BarriaMorales12@email.com</a> | Tel: 555-123-4567, 555-555-6553',
+            'Contact: <a href=&quot;mailto:BarriaMorales12@email.com&quot; style=&quot;color:#c8e6c9;text-decoration:underline;&quot;>BarriaMorales12@email.com</a> | Phone: 555-123-4567, 555-555-6553'
+        )">Traducir</button>
+    </footer>
+    <script>
+        // Traducción de los enlaces de navegación
+        let navTranslated = false;
+        function toggleNavTranslate() {
+            const navLinks = document.querySelectorAll('#nav-links li a');
+            if (!navTranslated) {
+                navLinks[0].textContent = 'Home';
+                navLinks[1].textContent = 'Recipes';
+                navLinks[2].textContent = 'Tips';
+                navLinks[3].textContent = 'Contact';
+            } else {
+                navLinks[0].textContent = 'Inicio';
+                navLinks[1].textContent = 'Recetas';
+                navLinks[2].textContent = 'Consejos';
+                navLinks[3].textContent = 'Contacto';
+            }
+            navTranslated = !navTranslated;
+        }
+
+        // Traducción de textos individuales
+        function toggleTranslate(id, es, en) {
+            const el = document.getElementById(id);
+            if (!el.dataset.translated || el.dataset.translated === "false") {
+                if (el.tagName === "P" || el.tagName === "LI" || el.tagName === "H1" || el.tagName === "H2" || el.tagName === "H3" || el.tagName === "H4") {
+                    el.innerHTML = en;
+                } else {
+                    el.textContent = en;
+                }
+                el.dataset.translated = "true";
+            } else {
+                if (el.tagName === "P" || el.tagName === "LI" || el.tagName === "H1" || el.tagName === "H2" || el.tagName === "H3" || el.tagName === "H4") {
+                    el.innerHTML = es;
+                } else {
+                    el.textContent = es;
+                }
+                el.dataset.translated = "false";
+            }
+        }
+    </script>
+</body>
+</html>
